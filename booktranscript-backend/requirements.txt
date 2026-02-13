@@ -1,0 +1,30 @@
+# Core Python Data Science Libraries
+numpy>=1.21.0
+
+# Machine Learning & NLP
+scikit-learn>=1.0.0
+sentence-transformers>=2.2.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdfminer.six>=20220524
+
+# HuggingFace Hub integration (needed by sentence-transformers)
+huggingface-hub>=0.15.0
+transformers>=4.21.0
+torch>=1.12.0
+tokenizers>=0.13.0
+
+# Web framework
+fastapi>=0.100.0
+uvicorn>=0.22.0
+python-multipart>=0.0.6
+
+# Auth
+python-jose[cryptography]>=3.3.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# OpenAI (for chat endpoint)
+openai>=1.0.0
